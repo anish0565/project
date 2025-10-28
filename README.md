@@ -1,2 +1,2 @@
 # project
-to create a project
+to create a project.
